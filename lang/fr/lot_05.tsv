@@ -1,0 +1,27 @@
+# Lot 05 — championnat, Lily possédée, le Gardien, la mine sous l'Arène, rang X (22/11)
+# appariement corrigé à la main : tools/data/paires_corr.tsv
+@04CE82/04EF00	{b}…J'y crois pas,{n}que ça tourne{n}comme ça.{w}{b}{J}, je sens{n}venir un sale{n}coup.{w}{b}Pour ce champion-{n}nat, faudra être{n}très prudent.{w}
+@04CE82/04EFA4	{b}…Comment ça{n}a pu arriver…{n}{J}…{w}{b}J'ai un mauvais{n}pressentiment.{w}{b}Au championnat,{n}fais attention.{n}Moi… je ferai{w}{b}de mon mieux!!{w}
+@04CF08/04F04A	{b}Hé, {J}!{n}L'Unitron adverse{n}nous envoie un{w}{b}message!!{w}{b}Je bascule!{w}
+@04CF08/04F0AA	{b}{J}!{n}L'Unitron adverse{n}force la liaison!{w}{b}Je te le passe!{w}
+@04CF5D	{b}Lily!? {J},{n}cette voix… ce{n}n'est pas Lily?{w}
+@04CF82	{b}Quoiii?? Pourquoi{n}la voix de Lily!?{n}{J}, hein?{w}
+@04CFAD	{b}{J}…{n}Moi… pour…quoi{n}est-ce que je me{w}{b}bats…?{w}{b}Mon corps… n'obéit{n}plus… il ne bouge{n}plus… Et j'en…{w}{b}j'entends…{w}{b}"Moissonne vies{n}et âmes. Récolte{n}les âmes des{w}{b}guerriers, et{n}offre-les-moi."{w}{b}Qui? Qui parle?{n}Pourquoi? À qui{n}les offrir?{w}{b}Je… ne veux plus{n}me battre. Je ne{n}veux plus… Mais…{w}{b}je n'en peux…{n}plus…{w}
+@04D0B9	{b}{J}! Danger!{n}Le cœur d'Unitron{n}de Satanachia{w}{b}s'emballe!{w}{b}Il arrive!!{w}
+@04D105	{b}Non!! Comment!?{n}{J}!!{n}Attention!{w}{b}Le cœur de{n}Satanachia{n}s'emballe!{w}{b}Kyaaah!{w}
+@04D154	{b}…{n}{J}… je suis{n}désolée… je…{w}{b}…!?{n}Ah, non! Arrê…{n}tez!!{w}{b}……………………{n}……………………{n}……………………{w}{b}…Je suis… la{n}Gardienne… Celle{n}qui éclaire tout…{w}{b}…Je suis… la{n}lumière qui{n}baigne tout…{w}{b}…Éclats de vie,{n}rassemblez-vous.{n}…Toute vie à moi.{w}{b}…L'heure de{n}l'éveil… est{n}proche.{w}{b}…Oui.{w}{b}…Tous les cœurs{n}s'éveilleront…{n}…et tout sera un.{w}{b}…C'est un avenir{n}…déjà écrit. Un{n}destin…{w}{b}…inéluctable.{n}…L'unique…{n}…vérité.{w}{b}…Et elle est…{n}toute proche…{w}
+@04D2A4	{b}Bravo, {J}!!{n}Joli combat! Ça{n}faisait longtemps{w}{b}que j'avais pas{n}vibré comme ça!{w}{b}…?{n}Qu'est-ce que vous{n}avez, à tirer{w}{b}cette tête?{w}
+@04D311	{b}…Jean,{n}la pilote de{n}Satanachia…{w}{b}elle va bien?{w}
+@04D33F	{b}…Dis, Jean,{n}Lily… la pilote{n}de Satanachia,{w}{b}elle va comment?{w}
+@04D37A	{b}Ah, la petite?{n}Elle est un peu{n}confuse, mais{w}{b}pas blessée.{n}T'inquiète pas.{w}{b}Par contre, elle a{n}l'air terrifiée.{n}Alors pour{w}{b}aujourd'hui, je{n}l'ai renvoyée{n}chez elle.{w}
+@04D3FF	{b}…Ouf… tant mieux.{n}Au moins, Lily{n}est pas blessée.{w}
+@04D431	{b}Ouf, tant mieux!{n}S'il était arrivé{n}un truc à Lily…{w}
+@04D45F	{b}Quand même… une{n}gamine aux{n}commandes de ça…{w}{b}Il se trame un{n}sale truc, je le{n}sens…{w}{b}…{w}{b}Hé, champion!{n}Voilà déjà ton{n}lot et ta prime.{w}{b}[Titre: Maître{n}des Maîtres]{n}[Prime: 100000GP]{w}{b}[Lot: Zeus]{w}{b}Repose-toi bien.{n}Demain, c'est la{n}remise des prix,{w}{b}oublie pas!{w}
+@04D5A6/04FB62	{b}Merci, Jean.{n}{J}, on y va!{n}On en parle à{w}{b}l'atelier.{w}
+@04D5A6/04FBAC	{b}Merci★ Jean!{n}Bon, on rentre?{n}On a plein de{w}{b}trucs à faire.{w}
+@04D5D0	{b}Tiens, champion!{n}Tu te balades?{w}{b}L'Arène prépare{n}la remise des{n}prix, désolé.{w}
+@04D63D	{b}{J}!{n}C'est grave!!{w}{b}Écoute bien. C'est{n}une affaire{n}délicate, mais je{w}{b}dois t'en parler.{w}{b}Tu sais qu'une{n}météorite est{n}tombée jadis sur{w}{b}Tridiss? Eh bien,{n}elle est tombée{n}ici.{w}{b}Oui, là où se{n}trouve l'Arène.{n}Dans la météorite,{w}{b}on a trouvé des{n}cristaux{n}d'énergie.{w}{b}Tu le sais: ce{n}sont ces cristaux,{n}les Uni-Tron, qui{w}{b}font marcher les{n}Unitrons.{w}{b}Mais tu ne trouves{n}pas ça bizarre?{n}Une seule{w}{b}météorite, et{n}pourtant Raphias{n}produit et{w}{b}exporte toujours{n}des cristaux.{w}{b}Tous ces cristaux,{n}d'où viennent-ils,{n}à ton avis?{w}{b}Sous l'Arène, il y{n}a un donjon{n}secret: une mine.{w}{b}Un énorme bloc de{n}cristal y est{n}enfoui. Et ce{w}{b}n'est pas un bloc{n}comme les autres.{w}{b}C'est un cristal{n}qui grandit.{w}{b}Tout à l'heure, un{n}mineur est sorti,{n}couvert de{w}{b}blessures. Il a{n}dit que le cristal{n}avait tué ses{w}{b}collègues… et{n}qu'il les avait{n}dévorés.{w}{b}…{J}.{n}Toi seul peux{n}arrêter ça.{w}{b}Je t'en prie!{n}L'entrée, je m'en{n}occupe. Par ici!!{w}
+@04D9B8	{b}Le sous-sol,{n}c'est par ici.{w}{b}…{J}…{n}Je compte sur toi!{w}
+@04D9EC	{b}Tiens, {J}!!{n}Ça fait longtemps!{w}{b}Dire que depuis{n}ce combat, il{n}s'est déjà passé{w}{b}un an…{w}{b}{P} va bien?{n}Dis-lui de passer{n}nous voir!{w}{b}Ah, au fait!{n}…On ajoute un{n}nouveau rang!{w}{b}Le rang X. On est{n}en train de le{n}préparer.{w}{b}Désolé, mais{n}repasse plus tard.{w}{b}À bientôt, {J}!{w}
+@04DB19	{b}Ça, c'est le{n}champion!! Beau{n}combat!{w}{b}Ha ha ha! Plus{n}personne peut te{n}battre. Sans rire.{w}{b}Par contre, pas{n}de lot à ce rang.{n}À la place…{w}{b}{n}[Titre: Légende!!]{w}{b}…Légende. Tu es{n}désormais un{n}maître légendaire.{w}{b}Reste digne d'un{n}champion, hein!!{w}
+@04DC2E/050534	{b}{J}!{n}Alors, ce rang X?{n}Ça fait longtemps!{w}{b}Tu n'as rien perdu{n}de ta forme. Digne{n}d'un champion!{w}{b}On peut encore{n}combattre à{n}l'Arène, alors{w}{b}on y retourne{n}quand tu veux.{w}

@@ -1,0 +1,867 @@
+# Tables de noms à enregistrements fixes (tools/tables.py). table<TAB>n° (1 = 1re entrée)<TAB>français
+# Noms : 6 caractères max ; descriptions : 18 max. Traduit depuis le JAPONAIS (out/tables_en_jp.tsv).
+# Races (création du perso) : Humain, Sylvain (Forester), Ondin (Mariner), Avien (Birdian), Saurien (Lizardman).
+# ---- pièces / objets (JP フレアコート… ; glossaire 〜コート = Manteau)
+pieces	1	MtFeu
+pieces	2	MtBois
+pieces	3	MtEau
+pieces	4	MtVent
+pieces	5	MtTerr
+pieces	6	MtLum
+pieces	7	MtTén
+pieces	8	MtMir
+pieces	9	Radar5
+pieces	10	Radar8
+pieces	11	Rad.10
+pieces	12	Cycl10
+pieces	13	Cycl20
+pieces	14	Cycl30
+pieces	15	Pann15
+pieces	16	Pann30
+pieces	17	Pann50
+pieces	18	Armu25
+pieces	19	Armu50
+pieces	20	Armu80
+pieces	21	Rés.15
+pieces	22	Rés.30
+pieces	23	Rés.60
+pieces	24	Bst10
+pieces	25	Bst20
+pieces	26	Bst30
+pieces	27	Plq.10
+pieces	28	Plq.20
+pieces	29	Plq.30
+pieces	30	Acc.10
+pieces	31	Acc.20
+pieces	32	Acc.30
+pieces	33	Vern10
+pieces	34	Vern20
+pieces	35	Vern30
+pieces	36	AutRép
+pieces	37	Propgl
+pieces	38	Répar1
+pieces	39	Répar2
+pieces	40	Répar3
+pieces	41	Répar4
+pieces	42	RépTot
+pieces	43	Annul.
+pieces	44	PDrive
+pieces	45	ChampE
+pieces	46	Viseur
+pieces	47	Turbo
+pieces	48	Absorb
+pieces	49	Acide
+pieces	50	Brouil
+pieces	51	MagSol
+pieces	52	Outil1
+pieces	53	Outil2
+pieces	54	Outil3
+pieces	55	Outil4
+pieces	56	Meistr
+pieces	57	Acier
+pieces	58	Argent
+pieces	59	Or
+pieces	60	Tungst
+pieces	61	Platin
+pieces	62	Mithrl
+pieces	63	Salamd
+pieces	64	Dryade
+pieces	65	Ondine
+pieces	66	Sylphe
+pieces	67	Gnome
+pieces	68	Hihiro
+pieces	69	Orichl
+pieces	70	Zeus
+pieces	71	Hadès
+# ---- descriptions des pièces (18 max ; {78} = triangle ▶). Objets temporaires : +30 % / -30 % VÉRIFIÉ dans le
+# code (0x20CE3F : multiplicateur 100 +/- 0x1E) ; le JP dit 30, l'anglais 15 était FAUX.
+desc_pieces	1	Corps{78}[Feu]
+desc_pieces	2	Corps{78}[Bois]
+desc_pieces	3	Corps{78}[Eau]
+desc_pieces	4	Corps{78}[Vent]
+desc_pieces	5	Corps{78}[Terre]
+desc_pieces	6	Corps{78}[Lumière]
+desc_pieces	7	Corps{78}[Ténèbres]
+desc_pieces	8	Copie élém. ennemi
+desc_pieces	9	+5% de critique
+desc_pieces	10	+8% de critique
+desc_pieces	11	+10% de critique
+desc_pieces	12	Conso. d'EP -10%
+desc_pieces	13	Conso. d'EP -20%
+desc_pieces	14	Conso. d'EP -30%
+desc_pieces	15	Récup. d'EP +15%
+desc_pieces	16	Récup. d'EP +30%
+desc_pieces	17	Récup. d'EP +50%
+desc_pieces	18	Armure: HP +25
+desc_pieces	19	Armure: HP +50
+desc_pieces	20	Armure: HP +80
+desc_pieces	21	Réservoir: EP +15
+desc_pieces	22	Réservoir: EP +30
+desc_pieces	23	Réservoir: EP +60
+desc_pieces	24	Moteur: AP +10
+desc_pieces	25	Moteur: AP +20
+desc_pieces	26	Moteur: AP +30
+desc_pieces	27	Blindage: SP +10
+desc_pieces	28	Blindage: SP +20
+desc_pieces	29	Blindage: SP +30
+desc_pieces	30	Émetteur: RP +10
+desc_pieces	31	Émetteur: RP +20
+desc_pieces	32	Émetteur: RP +30
+desc_pieces	33	Vernier: MP +10
+desc_pieces	34	Vernier: MP +20
+desc_pieces	35	Vernier: MP +30
+desc_pieces	36	Guérit paralysie
+desc_pieces	37	Soigne manque d'EP
+desc_pieces	38	Rend 30 HP
+desc_pieces	39	Rend 50 HP
+desc_pieces	40	Rend 100 HP
+desc_pieces	41	Rend 150 HP
+desc_pieces	42	Rend tous les HP
+desc_pieces	43	Soigne tout état
+desc_pieces	44	AP +30% (temp.)
+desc_pieces	45	SP +30% (temp.)
+desc_pieces	46	RP +30% (temp.)
+desc_pieces	47	MP +30% (temp.)
+desc_pieces	48	AP ennemi -30%
+desc_pieces	49	SP ennemi -30%
+desc_pieces	50	RP ennemi -30%
+desc_pieces	51	MP ennemi -30%
+desc_pieces	52	Outil bon marché
+desc_pieces	53	Outil de base
+desc_pieces	54	Outil de qualité
+desc_pieces	55	Outil de pro
+desc_pieces	56	Outil d'exception
+desc_pieces	57	Métal très courant
+desc_pieces	58	Métal blanc et vif
+desc_pieces	59	Métal à éclat doré
+desc_pieces	60	Métal rare et dur
+desc_pieces	61	Métal très coûteux
+desc_pieces	62	Métal des fées
+desc_pieces	63	Gemme du feu
+desc_pieces	64	Gemme du bois
+desc_pieces	65	Gemme de l'eau
+desc_pieces	66	Gemme du vent
+desc_pieces	67	Gemme de la terre
+desc_pieces	68	Métal le plus dur
+desc_pieces	69	Pierre volante
+desc_pieces	70	Gemme de lumière
+desc_pieces	71	Gemme des ténèbres
+# ---- monstres (JP かぶっこ…)
+monstres	1	Souche
+monstres	2	Mygale
+monstres	3	Scolop
+monstres	4	Scorpi
+monstres	5	Courge
+monstres	6	Lierre
+monstres	7	Coyote
+monstres	8	Ardent
+monstres	9	Leurre
+monstres	10	Flora
+monstres	11	Matchu
+monstres	12	Mashu
+monstres	13	Frelon
+monstres	14	Loup
+monstres	15	Pétale
+monstres	16	Sylvan
+monstres	17	Marcas
+monstres	18	Éléfan
+monstres	19	Calmar
+monstres	20	Hippoc
+monstres	21	Narval
+monstres	22	Orque
+monstres	23	Otarie
+monstres	24	Azarin
+monstres	25	Mérou
+monstres	26	Murène
+monstres	27	Pataud
+monstres	28	Rocher
+monstres	29	Geyser
+monstres	30	Frimas
+monstres	31	Triton
+monstres	32	Métrit
+monstres	33	Abysse
+monstres	34	Rainet
+monstres	35	Coâroi
+monstres	36	Ammon
+monstres	37	Crâne
+monstres	38	Crânio
+monstres	39	Momie
+monstres	40	Osseux
+monstres	41	Façade
+monstres	42	Quartz
+monstres	43	Oculo
+monstres	44	Bucco
+monstres	45	Dragos
+monstres	46	GolemM
+monstres	47	Golem
+monstres	48	Rieur
+monstres	49	Râleur
+monstres	50	Léchou
+monstres	51	Frisé
+monstres	52	Toupie
+monstres	53	Pingun
+monstres	54	Lapeur
+monstres	55	Dratri
+monstres	56	Métris
+monstres	57	Cocatr
+monstres	58	Chimèr
+monstres	59	Mutant
+monstres	60	Mouche
+monstres	61	Guivre
+monstres	62	Cornu
+monstres	63	Harpie
+monstres	64	Parpie
+monstres	65	Griffo
+monstres	66	Coatl
+monstres	67	Pierro
+monstres	68	Fumeux
+monstres	69	Destin
+monstres	70	Poilu
+monstres	71	Hyoei
+monstres	72	Hiii!
+monstres	73	Hypno
+monstres	74	Cerbin
+monstres	75	Licorn
+monstres	76	Pharao
+monstres	77	Lamia
+monstres	78	Raton
+monstres	79	Glacia
+monstres	80	Chacal
+monstres	81	Dragon
+monstres	82	Sphinx
+monstres	83	Templi
+monstres	84	Dracos
+monstres	85	Serpac
+monstres	86	Poulpe
+monstres	87	Sangac
+monstres	88	Navet
+monstres	89	Ent
+monstres	90	Kraken
+monstres	91	Roc
+monstres	92	Béhémo
+monstres	93	Trifid
+monstres	94	Tiamat
+monstres	95	Simurg
+monstres	96	Catobl
+monstres	97	Unitic
+monstres	98	Alex
+monstres	99	Crofrd
+monstres	100	Lester
+monstres	101	Galadr
+monstres	102	Findel
+monstres	103	Leygos
+monstres	104	Leucos
+monstres	105	Ligeia
+monstres	106	Parthé
+monstres	107	Hawkey
+monstres	108	Crawel
+monstres	109	Eegle
+monstres	110	Mélusi
+monstres	111	Vasuki
+monstres	112	Typhon
+monstres	113	Fenrir
+monstres	114	Domina
+monstres	115	Neptun
+monstres	116	Obéron
+monstres	117	Balrog
+monstres	118	Satana
+# ---- attaques des monstres (JP アイスブレス…)
+att_monstres	1	Givre
+att_monstres	2	Lame W
+att_monstres	3	Fumée
+att_monstres	4	Éclat
+att_monstres	5	Remous
+att_monstres	6	Bâton
+att_monstres	7	Gaz
+att_monstres	8	Faux
+att_monstres	9	Mordre
+att_monstres	10	Cri
+att_monstres	11	Dévore
+att_monstres	12	GigaCh
+att_monstres	13	Ruade
+att_monstres	14	Croc
+att_monstres	15	Acide
+att_monstres	16	Bec
+att_monstres	17	Mirage
+att_monstres	18	Dureté
+att_monstres	19	Régén.
+att_monstres	20	Hypno
+att_monstres	21	Bûcher
+att_monstres	22	Soleil
+att_monstres	23	Semis
+att_monstres	24	Géocro
+att_monstres	25	Fatal
+att_monstres	26	Regard
+att_monstres	27	Purif.
+att_monstres	28	Sucs
+att_monstres	29	Tentac
+att_monstres	30	Répare
+att_monstres	31	Flot
+att_monstres	32	Hacher
+att_monstres	33	Ombre
+att_monstres	34	Charge
+att_monstres	35	Estoc
+att_monstres	36	Lianes
+att_monstres	37	Fouet
+att_monstres	38	Griffe
+att_monstres	39	Queue
+att_monstres	40	Plumor
+att_monstres	41	Poing
+att_monstres	42	Miasme
+att_monstres	43	Renaît
+att_monstres	44	Venin
+att_monstres	45	Dard
+att_monstres	46	Spores
+att_monstres	47	Épines
+att_monstres	48	Repli
+att_monstres	49	Assaut
+att_monstres	50	Drain
+att_monstres	51	Tornad
+att_monstres	52	Énigme
+att_monstres	53	Danse
+att_monstres	54	Lueur
+att_monstres	55	Fuite
+att_monstres	56	Mucus
+att_monstres	57	Piège
+att_monstres	58	Explos
+att_monstres	59	Pince
+att_monstres	60	Ourag.
+att_monstres	61	Farce
+att_monstres	62	Coup
+att_monstres	63	Rayon
+att_monstres	64	Sabot
+att_monstres	65	Gel
+att_monstres	66	DagueF
+att_monstres	67	Plume
+att_monstres	68	Écrase
+att_monstres	69	Gelœil
+att_monstres	70	Flamme
+att_monstres	71	Brûle
+att_monstres	72	Langue
+att_monstres	73	Pingun
+att_monstres	74	Pollen
+att_monstres	75	Bandes
+att_monstres	76	Macabr
+att_monstres	77	Enlace
+att_monstres	78	Magie
+att_monstres	79	Flûte
+att_monstres	80	Brume
+att_monstres	81	Rafale
+att_monstres	82	MégaCh
+att_monstres	83	Ruine
+att_monstres	84	Charme
+att_monstres	85	Neige
+att_monstres	86	Ténèbr
+att_monstres	87	Corne
+# ---- corps (1-30), jambes (31-74), dos (75-94), bras (95-227)
+corps	1	Corps1
+corps	2	Corps2
+corps	3	Corps3
+corps	4	Corps1
+corps	5	Corps2
+corps	6	Corps3
+corps	7	Corps1
+corps	8	Corps2
+corps	9	Corps3
+corps	10	Corps1
+corps	11	Corps2
+corps	12	Corps3
+corps	13	Corps1
+corps	14	Corps2
+corps	15	Corps3
+corps	16	Cœur1
+corps	17	Cœur2
+corps	18	Cœur3
+corps	19	Cœur4
+corps	20	Cœur5
+corps	21	Cœur6
+corps	22	Cœur7
+corps	23	Cœur8
+corps	24	Cœur9
+corps	25	CœurX
+corps	26	OrbFeu
+corps	27	OrbVer
+corps	28	OrbEau
+corps	29	OrbVnt
+corps	30	OrbTer
+corps	31	BaseH
+corps	32	BaseA
+corps	33	Chevlr
+corps	34	Paladi
+corps	35	BaseS
+corps	36	Marbre
+corps	37	Obsidi
+corps	38	Pitre
+corps	39	Charon
+corps	40	BaseO
+corps	41	Sirène
+corps	42	Dauphi
+corps	43	Léviat
+corps	44	BaseSa
+corps	45	Tortue
+corps	46	Combat
+corps	47	Dracon
+corps	48	Brave
+corps	49	Dino1
+corps	50	Dino2
+corps	51	Guivr1
+corps	52	Guivr2
+corps	53	Aéro1
+corps	54	Aéro2
+corps	55	Jupe1
+corps	56	Jupe2
+corps	57	Chenl1
+corps	58	Chenl2
+corps	59	Boost1
+corps	60	Boost2
+corps	61	Craftr
+corps	62	Ressor
+corps	63	Tigre
+corps	64	Mante
+corps	65	Manta
+corps	66	Multi
+corps	67	Char
+corps	68	Rivet
+corps	69	Centau
+corps	70	Saurus
+corps	71	Tentac
+corps	72	Crabe
+corps	73	Guêpe
+corps	74	Magie
+corps	75	Propu1
+corps	76	Propu2
+corps	77	Propu3
+corps	78	Propu4
+corps	79	Propu5
+corps	80	Garuda
+corps	81	Séraph
+corps	82	Ailfer
+corps	83	Barbat
+corps	84	Élytre
+corps	85	Pousse
+corps	86	RobeBl
+corps	87	Voile
+corps	88	SJW
+corps	89	Gravit
+corps	90	Éther
+corps	91	Titani
+corps	92	LionMr
+corps	93	Mikaël
+corps	94	AileD
+corps	95	PoingB
+corps	96	PoingP
+corps	97	PoingA
+corps	98	Soie
+corps	99	Chêne
+corps	100	Arbal.
+corps	101	Hydro
+corps	102	Glace
+corps	103	LameH
+corps	104	Faucon
+corps	105	Alizé
+corps	106	Tueur
+corps	107	Ogre
+corps	108	Golem
+corps	109	Géant
+corps	110	Aimant
+corps	111	Agrafe
+corps	112	Mart.S
+corps	113	Pince
+corps	114	Ciseau
+corps	115	Tournv
+corps	116	Perceu
+corps	117	Mart.G
+corps	118	OmbreC
+corps	119	TournD
+corps	120	Haken
+corps	121	Sabre
+corps	122	Doscie
+corps	123	Sabre+
+corps	124	Glaive
+corps	125	Gram
+corps	126	Levatn
+corps	127	Windia
+corps	128	Démon
+corps	129	Croisé
+corps	130	Hachet
+corps	131	HacheG
+corps	132	Tomaho
+corps	133	Bipenn
+corps	134	TerraB
+corps	135	Boulet
+corps	136	Fléau
+corps	137	S-fil
+corps	138	Masse
+corps	139	CroixS
+corps	140	Lance
+corps	141	Foret
+corps	142	Pique
+corps	143	Tornad
+corps	144	Hélice
+corps	145	Crocht
+corps	146	Gaffe
+corps	147	Harpon
+corps	148	GrifGl
+corps	149	GrifDm
+corps	150	Fouet
+corps	151	Fouet2
+corps	152	FouetF
+corps	153	9Queue
+corps	154	Orage
+corps	155	Fourch
+corps	156	Griff3
+corps	157	Tridnt
+corps	158	Loup
+corps	159	TigreB
+corps	160	Disque
+corps	161	DisqP
+corps	162	DisqC
+corps	163	DisqX
+corps	164	DisqV
+corps	165	Câble
+corps	166	Filins
+corps	167	Lacis
+corps	168	Éclair
+corps	169	Tesla
+corps	170	Mage
+corps	171	Magus
+corps	172	Occult
+corps	173	Archim
+corps	174	MainDv
+corps	175	Crâne
+corps	176	TêteDr
+corps	177	GrifNr
+corps	178	Maudit
+corps	179	Enfer
+corps	180	Ress.A
+corps	181	Détent
+corps	182	Ondule
+corps	183	Zoom
+corps	184	Bélier
+corps	185	Griffe
+corps	186	3Dague
+corps	187	Katar
+corps	188	Indra
+corps	189	Agni
+corps	190	Manip.
+corps	191	Duo
+corps	192	Chalum
+corps	193	Cryo
+corps	194	Ashura
+corps	195	ScieC
+corps	196	ScieR
+corps	197	Tronç.
+corps	198	Bûchrn
+corps	199	Tranch
+corps	200	PoingK
+corps	201	Gantel
+corps	202	PoingR
+corps	203	Cotte
+corps	204	Harnoi
+corps	205	Soldat
+corps	206	Scorp.
+corps	207	Lucane
+corps	208	Mantis
+corps	209	GrifRg
+corps	210	Pistol
+corps	211	Vulcan
+corps	212	Missil
+corps	213	Gatlin
+corps	214	Phalan
+corps	215	Bazook
+corps	216	Fusil
+corps	217	CanonL
+corps	218	Canon2
+corps	219	Railgn
+corps	220	Castag
+corps	221	Yagyu
+corps	222	Fuma
+corps	223	Félin
+corps	224	Taupe
+corps	225	Diable
+corps	226	Évent.
+corps	227	Ferrai
+# ---- descriptions corps / jambes / dos / bras
+desc_corps	1	Corps Nv1 Humain
+desc_corps	2	Corps Nv2 Humain
+desc_corps	3	Corps Nv3 Humain
+desc_corps	4	Corps Nv1 Sylvain
+desc_corps	5	Corps Nv2 Sylvain
+desc_corps	6	Corps Nv3 Sylvain
+desc_corps	7	Corps Nv1 Ondin
+desc_corps	8	Corps Nv2 Ondin
+desc_corps	9	Corps Nv3 Ondin
+desc_corps	10	Corps Nv1 Avien
+desc_corps	11	Corps Nv2 Avien
+desc_corps	12	Corps Nv3 Avien
+desc_corps	13	Corps Nv1 Saurien
+desc_corps	14	Corps Nv2 Saurien
+desc_corps	15	Corps Nv3 Saurien
+desc_corps	16	Vieux cœur usé
+desc_corps	17	Cœur bas de gamme
+desc_corps	18	Cœur ordinaire
+desc_corps	19	Cœur pour l'Arène
+desc_corps	20	Cœur de qualité
+desc_corps	21	Cœur de l'élite
+desc_corps	22	Cœur haute qualité
+desc_corps	23	Cœur très pur
+desc_corps	24	Cœur suprême
+desc_corps	25	Issu de l'original
+desc_corps	26	Cristal d'Ifrit
+desc_corps	27	Cristal d'Ent
+desc_corps	28	Cristal du Kraken
+desc_corps	29	Cristal de Roc
+desc_corps	30	Cristal Béhémoth
+desc_corps	31	Base pour Humain
+desc_corps	32	Base pour Avien
+desc_corps	33	Jambes de guerrier
+desc_corps	34	Jambes de héros
+desc_corps	35	Base pour Sylvain
+desc_corps	36	Ornée de marbre
+desc_corps	37	Ornée d'obsidienne
+desc_corps	38	Style bouffon
+desc_corps	39	Style faucheuse
+desc_corps	40	Base pour Ondin
+desc_corps	41	Style esprit marin
+desc_corps	42	Style orque
+desc_corps	43	Style dieu marin
+desc_corps	44	Base pour Saurien
+desc_corps	45	Épais blindage
+desc_corps	46	Jambe de combat
+desc_corps	47	Écailles de dragon
+desc_corps	48	Jambe de vainqueur
+desc_corps	49	Petit dinosaure
+desc_corps	50	Dino à griffes
+desc_corps	51	Serpent puissant
+desc_corps	52	Serpent écailleux
+desc_corps	53	Vol à 2 moteurs
+desc_corps	54	Gros réacteur
+desc_corps	55	Avec vernier
+desc_corps	56	Plusieurs verniers
+desc_corps	57	Chenille robuste
+desc_corps	58	Double chenille
+desc_corps	59	Réacteur rapide
+desc_corps	60	Vitesse extrême
+desc_corps	61	Maîtrise gravité
+desc_corps	62	Saut à ressort
+desc_corps	63	Patte de tigre
+desc_corps	64	Faux de mante
+desc_corps	65	Raie robuste
+desc_corps	66	Multipattes stable
+desc_corps	67	Grandes roues
+desc_corps	68	Allure massive
+desc_corps	69	Cheval équilibré
+desc_corps	70	Très solide
+desc_corps	71	Pieuvre robuste
+desc_corps	72	Bernard-l'ermite
+desc_corps	73	Guêpe très mobile
+desc_corps	74	Lévite par magie
+desc_corps	75	Petit moteur
+desc_corps	76	Turbine modifiée
+desc_corps	77	Gros moteur
+desc_corps	78	Moteur renforcé
+desc_corps	79	Moteur suprême
+desc_corps	80	Ailes d'aigle
+desc_corps	81	Ailes d'ange
+desc_corps	82	Ailes-lames de fer
+desc_corps	83	Ailes de démon
+desc_corps	84	Ailes de scarabée
+desc_corps	85	Ailes de fée
+desc_corps	86	Cape blanc pur
+desc_corps	87	Cape de nuit noire
+desc_corps	88	Aile à 4 moteurs
+desc_corps	89	Moteur antigravité
+desc_corps	90	Science de pointe
+desc_corps	91	Ailes de Titania
+desc_corps	92	Cape de corsaire
+desc_corps	93	Ailes d'archange
+desc_corps	94	Ailes dragon noir
+desc_corps	95	Coup de poing
+desc_corps	96	Poing renforcé
+desc_corps	97	Poing à brassard
+desc_corps	98	Gant de soie
+desc_corps	99	Bras de chêne
+desc_corps	100	Bras chêne et arc
+desc_corps	101	Tire balles d'eau
+desc_corps	102	Poing de glace
+desc_corps	103	Bras lame d'eau
+desc_corps	104	Griffes aiguës
+desc_corps	105	Poing de vent
+desc_corps	106	Deux griffes
+desc_corps	107	Poing géant
+desc_corps	108	Bras de roche
+desc_corps	109	Renforcé de métal
+desc_corps	110	Attire par aimant
+desc_corps	111	Bras-agrafeuse
+desc_corps	112	Marteau de métal
+desc_corps	113	Pince en métal
+desc_corps	114	Ciseaux tranchants
+desc_corps	115	Jeu de tournevis
+desc_corps	116	Perceuse rapide
+desc_corps	117	Marteau très lourd
+desc_corps	118	Coupe les ombres
+desc_corps	119	Tord l'espace
+desc_corps	120	Lame sur le bras
+desc_corps	121	Épée fine, acérée
+desc_corps	122	Couteau de combat
+desc_corps	123	Sabre fourchu
+desc_corps	124	Lourde épée
+desc_corps	125	Épée des fées
+desc_corps	126	Lame incendiaire
+desc_corps	127	Lame du vent
+desc_corps	128	Lame infernale
+desc_corps	129	Épée de lumière
+desc_corps	130	Petite hache
+desc_corps	131	Hache de combat
+desc_corps	132	Hache affûtée
+desc_corps	133	Hache lourde
+desc_corps	134	Hache de la terre
+desc_corps	135	Boulet de métal
+desc_corps	136	Boulet à chaîne
+desc_corps	137	Boulet magique
+desc_corps	138	Boulet broyeur
+desc_corps	139	Boulet des étoiles
+desc_corps	140	Lance de métal
+desc_corps	141	Foret de métal
+desc_corps	142	Lance perforante
+desc_corps	143	Foret à tornade
+desc_corps	144	Foret à remous
+desc_corps	145	Bras à crochet
+desc_corps	146	Croc à bûches
+desc_corps	147	Crochet de combat
+desc_corps	148	Griffes de glace
+desc_corps	149	Griffes du démon
+desc_corps	150	Fouet de fil fin
+desc_corps	151	Fouet à 2 fils
+desc_corps	152	Fouet de feu
+desc_corps	153	Neuf fouets cachés
+desc_corps	154	Fouet de foudre
+desc_corps	155	Lance à 3 pointes
+desc_corps	156	3 griffes aiguës
+desc_corps	157	Arme du dieu marin
+desc_corps	158	Griffes de loup
+desc_corps	159	Griffes du tigre
+desc_corps	160	Bras en disque
+desc_corps	161	Disque à lames
+desc_corps	162	Disque tranchant
+desc_corps	163	Disque en croix
+desc_corps	164	Disque fend-vent
+desc_corps	165	Câble conducteur
+desc_corps	166	Câbles tressés
+desc_corps	167	Câble électrique
+desc_corps	168	Fil à décharge
+desc_corps	169	Puissante décharge
+desc_corps	170	Bras d'apprenti
+desc_corps	171	Bras de magicien
+desc_corps	172	Mage expérimenté
+desc_corps	173	Mage très puissant
+desc_corps	174	Pouvoir des dieux
+desc_corps	175	Os de démon
+desc_corps	176	Os de dragon
+desc_corps	177	Os de dieu démon
+desc_corps	178	Os dragon de feu
+desc_corps	179	Os dragon maudit
+desc_corps	180	Bras à ressort
+desc_corps	181	Ressort renforcé
+desc_corps	182	Ressort ondulant
+desc_corps	183	Vise le visage
+desc_corps	184	Brise murs de fer
+desc_corps	185	Griffes courtes
+desc_corps	186	Bras à 3 dagues
+desc_corps	187	Lame qui protège
+desc_corps	188	Katar de foudre
+desc_corps	189	Katar de feu
+desc_corps	190	Bras de travail
+desc_corps	191	Paire efficace
+desc_corps	192	Bras-chalumeau
+desc_corps	193	Bras réfrigérant
+desc_corps	194	Bras de chantier
+desc_corps	195	Scie circulaire
+desc_corps	196	Scie ultra rapide
+desc_corps	197	Scie à chaîne
+desc_corps	198	Abat les arbres
+desc_corps	199	Tranche l'acier
+desc_corps	200	Poing lourd
+desc_corps	201	Plaques renforcées
+desc_corps	202	Bras à propulseur
+desc_corps	203	Épaisses plaques
+desc_corps	204	Poing à plaques
+desc_corps	205	Patte de fourmi
+desc_corps	206	Pince de scorpion
+desc_corps	207	Mâchoire de lucane
+desc_corps	208	Bras faux de mante
+desc_corps	209	Scorpion pourpre
+desc_corps	210	Arme à un coup
+desc_corps	211	Tir en rafale
+desc_corps	212	Petits missiles
+desc_corps	213	Canons multiples
+desc_corps	214	Missiles en salve
+desc_corps	215	Petit missile
+desc_corps	216	Fusil à 2 canons
+desc_corps	217	Canon antiaérien
+desc_corps	218	Deux canons
+desc_corps	219	Gros canon brutal
+desc_corps	220	Castagnettes
+desc_corps	221	Shuriken mythique
+desc_corps	222	Kunai du clan Fuma
+desc_corps	223	Coussinets doux
+desc_corps	224	Idéal pour creuser
+desc_corps	225	Cristal douteux
+desc_corps	226	Arme à claques
+desc_corps	227	Bras hérissé
+# ---- techniques (bottes secrètes) + descriptions
+techniques	1	Nova
+techniques	2	Burst
+techniques	3	Ragnar
+techniques	4	Giga
+techniques	5	Racine
+techniques	6	Haie
+techniques	7	Yggdra
+techniques	8	Agasti
+techniques	9	Azur
+techniques	10	Dédale
+techniques	11	Vortex
+techniques	12	Source
+techniques	13	Rasoir
+techniques	14	Nuée
+techniques	15	Foudre
+techniques	16	Zéphyr
+techniques	17	Serres
+techniques	18	Égide
+techniques	19	Crocs
+techniques	20	Gaïa
+desc_tech	1	Brûle l'ennemi
+desc_tech	2	AP et RP + (temp.)
+desc_tech	3	Flammes de la fin
+desc_tech	4	Tout + (temp.)
+desc_tech	5	Racines perçantes
+desc_tech	6	SP et RP + (temp.)
+desc_tech	7	Rend tous les HP
+desc_tech	8	Paralyse l'ennemi
+desc_tech	9	Lame d'eau
+desc_tech	10	Affaiblit l'ennemi
+desc_tech	11	Tourbillon noir
+desc_tech	12	Résurrection auto
+desc_tech	13	Tornade tranchante
+desc_tech	14	RP et MP + (temp.)
+desc_tech	15	Foudroie l'ennemi
+desc_tech	16	Moitié des dégâts
+desc_tech	17	Griffes d'acier
+desc_tech	18	AP et SP + (temp.)
+desc_tech	19	Invoque une bête
+desc_tech	20	Aucun coût en EP
+# ---- rangs et races (fiche du pilote ; 0x5E450 / 0x5E48F)
+rangs	1	——————
+rangs	2	Recrue
+rangs	3	Vicomt
+rangs	4	Marqui
+rangs	5	Duc
+rangs	6	Seignr
+rangs	7	GdMaît
+rangs	8	M.d.M.
+rangs	9	Légend
+races	1	Humain
+races	2	Sylvai
+races	3	Ondin
+races	4	Avien
+races	5	Saurie

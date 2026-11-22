@@ -1,0 +1,115 @@
+# Lot 20 — interface sans jumeau japonais (traduite d'après l'anglais et le japonais connu) (22/11)
+# ⚠ menus de lieux (rue, plan) = grille de 6 caractères STRICTS (« Atelier » débordait : vu à l'écran)
+# ⚠ invites « Question? Oui Non » (16 colonnes) : Oui en colonne 9, Non en 13 (curseur décalé par build.py, CURSEURS) ;
+#   autres choix (Vite/Lent, OUI/NON…) à la même colonne que l'anglais. Titres Charger/Sauvegarde/Effacer : 11 colonnes.
+@00D0C2	{b}Menu
+@00D0CD	{b} Nouvelle{n}{n} Charger{n}{n} Options
+@00D333	{b}Options
+@00D33B	{b}Vitesse texte{n}{n}       Vite Lent
+@00D35C	{b}Animation{n}{n}       OUI  NON
+@00D43D	{b}Effacer données{n}Lesquelles?{n}     Tout Choix
+@00D544	{b}Effacer données{n}Tout effacer?{n}       Oui  Non
+@00DF5B	 Charger{00}{00}{00}
+@00DF61	 Sauvegarde
+@00DF67	 Effacer{00}{00}{00}
+@00DF6E	{n}     ★VIDE★
+@00DFCE	Charger? Oui Non
+@00DFDF	Effacer? Oui Non
+@00DFF0	Sauver?  Oui Non
+@00E001	Écraser? Oui Non
+@01774C	Oui   Non
+@018F9F	Maître
+@018FA6	 Ing.
+@018FB0	Svt
+@0190F2	<vide>
+@0190F9	Bras
+@0190FD	Mat.{00}
+@019103	Out.
+@01A31A	NON
+@01B340	Achat
+@01B344	Vente
+@01B349	Fin{00}
+@025423	{b}Frappe{n}Objet{n}{n}Charge{n}
+@025439	Fuite
+@025A4B	Gain:{91}EXP!!{n}
+@025A5C	Reçu:{91}GP!!{n}
+@025A6B	Trouvé:{A1}!{n}
+@025B8A	{b}{B0} ne peut{n}{n}pas attaquer!!
+@025C1A	Garage
+@025C21	Marché
+@025C28	Arène{00}
+@025C2F	Place{00}
+@025C36	Carte{00}
+@026D1A	{b}Carl
+@026D20	{b}Pinky
+@026D27	Entre ton nom{00}{00}
+@026D37	Nom du partenaire{00}
+@026D4A	RetourFin
+@026D54	{75}{76}{77}{78}:Choix    A:OK{n}   B:Retour
+@027487	        Ville
+@027493	Forêt Verdoyante{00}
+@0274A5	  Couloir Azur{00}{00}{00}
+@0274B7	  Ruines du Vent
+@0274C7	Dédale de Pierre
+@0274ED	Donjon d'arbres.{n}Élément:{n}Bois{n}
+@027513	Grotte sous la{n}mer. Élément:{n}Eau{n}
+@027536	Ruines volantes.{n}Élément: Vent{n}
+@027555	Enfoui sous{n}terre. Élément:{n}Terre{n}
+@027590	Entrer?  Oui Non
+@0275B1	{n}{J} est K.O.…{w}
+@049757	Camp{n}{n}
+@04975E	 Objet
+@049765	 Stats
+@04976C	 Fuite
+@049773	 Fin{00}{00}
+@04977A	Objet{n}{n}
+@049781	 Usage
+@049788	 Liste
+@049796	 Fin{00}{00}
+@04979D	 ★Objets★{00}
+@0497D1	30 HP rendus{00}
+@049842	{n}{n}HP:
+@04984C	{n}État
+@049854	Normal
+@04985B	Oxydé{00}
+@049862	Sortir?  Oui Non
+@049873	 Ouvrir?{n}{n}   Oui  Non
+@04988D	{n}C'est vide…
+@04989C	 trouvé!{n}
+@0498A5	Trouvé:{n}{n}
+@0498B4	Mais tu ne peux{n}pas le porter…
+@0498D3	Zone0
+@049A33	Tenter?  Oui Non
+@049A44	Partant? Oui Non
+@049B58	Arène{00}
+@049B5F	Mine{00}{00}
+@049BBC	Entrée{n}
+@049BC3	Fin{n}
+@049C02	 RangX
+@049C09	 Fin{00}
+@049C83	{n}   Coût{00}{00}
+@049C8E	Tour 1
+@049C95	Tour 2
+@049C9C	Tour 3
+@049CA3	Tour 4
+@049CAA	Tour 5
+@049CB1	Finale
+@049CD0	{n}   Combat  Fin
+@049E7A	Place{00}
+@049E81	 Bar{00}{00}
+@049E88	Centre
+@049E8F	Forêt{00}
+@049E96	Source
+@049E9D	Garage
+@049EA4	Marché
+@049EEA	Bar{00}{00}{00}
+@049EF1	Centre
+@049EF8	Forêt{00}
+@049EFF	Source
+@04A1A7	{n}{n}Objet:{n}
+@04A1B0	Prix:{n}
+# @05E48F Légende : RETIRÉ (0x25E48F = base 1-indexée des races, cf. tools/tables.py « rangs »)
+# combat : annonces d'attaque hors catalogue (relogées via data/refs_sup.tsv ; vues à l'écran 22/11)
+@025494	{b}{J} attaque:{n}{n}{B1}!!
+@02549E	{b}{J} attaque:{n}{n}{B2}!!
+@0254A8	{b}{B0} attaque:{n}{n}{A1}!!

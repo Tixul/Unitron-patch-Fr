@@ -1,0 +1,7 @@
+# Références vérifiées à la main, ajoutées au catalogue (tools/build.py, ajouter_refs_sup) : ADR<TAB>offsets fichier
+# des pointeurs 32 bits. Chaînes absentes du catalogue, ou pointeurs de table jugés « faibles » par l'extracteur.
+025494	25BD2
+02549E	25BD6
+0254A8	0B5D6 0B7F3 0B86A 0C130 0C1B4 0C1F2 0C288 0C36F
+049BBC	49BC9
+049BC3	49BCD

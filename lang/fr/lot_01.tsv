@@ -1,0 +1,145 @@
+# Lot 01 — système, menus de l'atelier, combat (traduit depuis le JP, 22/11)
+@00D378	{b}Effacer données{n}{n} ★Tout effacer?★
+@00D56F	{b}Effacer données{n}Effacement…
+@00D588	{b}Effacer données{n}Tout est effacé.
+@00E051	 Partie chargée{00}
+@00E062	Données effacées
+@00E073	 Partie sauvée!{00}
+@017BF7	Fin{00}
+@017C7A	Fin{00}
+@017D2A	Bras
+@017D9B	Acc.{00}
+@017E08	Fin{00}
+@0181EC	 ★Access★{00}
+@0181F7	 ★Objets★{00}
+@018202	 ★Outils★{00}
+@01820D	★Matériau★
+@018402	  ★Corps★{00}
+@01840D	  ★Cœur★{00}{00}
+@018418	  ★Jambes★
+@018423	  ★Dos★{00}{00}{00}
+@01842E	  ★Bras★{00}{00}
+@018439	Sél. bras{00}
+@018444	Sél. mat.{00}
+@01844F	Sél. outil
+@0186E4	★Réglages★
+@018959	EP
+@0191AF	HP
+@0191B2	EP
+@0191B5	AP
+@0191B8	SP
+@0191BB	RP
+@0191BE	MP
+@01A309	Moi{00}
+@01A30E	Autre
+@01A317	OK
+@02543E	Abandon
+@02544C	{b}{n}{B0}{n}apparaît!!
+@025462	{b}{n}Que faire!?
+@0254B2	{b}Coup spécial{n}de {J}:{n}{B3}!!
+@0254CB	{b}Technique ultime{n}de {J}:{n}{B4}!!
+@0254E4	{b}{J} subit{n}{n}{91} dégâts!!
+@0254F9	{b}{B0} subit{n}{n}{91} dégâts!!
+@02550E	{b}{B0} subit{n}{n}{91} dégâts!!
+@025523	{b}Coup critique!!
+@025533	{b}Point vital{n}touché!!
+@025543	{b}{J} esquive{n}{n}l'attaque!!
+@02555D	{b}{J}{n}{n}manque son coup!!
+@02556C	{b}{B0} esquive{n}{n}l'attaque!!
+@025584	{b}{J} ne subit{n}{n}aucun dégât!!
+@02559B	{b}Aucun dégât{n}infligé à{n}{B0}!!
+@0255B1	{b}{B0} ne subit{n}{n}aucun dégât!!
+@0255C6	{b}{J} subit{n}{n}une paralysie!!
+@0255E0	{b}{B0} subit{n}{n}une paralysie!!
+@0255F3	{b}{J} se met{n}{n}à rouiller!!
+@02560B	{b}{B0} se met{n}{n}à rouiller!!
+@025618	{b}{J} a une{n}{n}fuite d'énergie!!
+@025632	{b}{B0} a une{n}{n}fuite d'énergie!!
+@02564A	{b}{J} sombre{n}{n}dans la confusion!
+@025665	{b}{B0} sombre{n}{n}dans la confusion!
+@025677	{b}{J} résiste{n}à l'effet{n}secondaire!!
+@025697	{b}{B0} résiste{n}à l'effet{n}secondaire!!
+@0256B5	{b}La rouille ronge{n}{n}{J}!!
+@0256CF	{b}La rouille ronge{n}{n}{B0}!
+@0256E6	{b}{J} perd{n}{n}de l'énergie!!
+@025700	{b}{B0} perd{n}{n}de l'énergie!
+@025717	{b}{J} perd{n}{n}{91} EP!!
+@025729	{b}{B0} perd{n}{n}{91} EP!!
+@025739	{b}{n}{J}{n}s'embrouille!!
+@02574D	{b}{B0} a{n}l'esprit{n}embrouillé!!
+@02575F	{b}{n}{J} ne peut{n}plus bouger!!
+@025774	{b}{B0} ne peut{n}{n}plus bouger!!
+@025787	{b}{n}{J} ne peut{n}pas attaquer!!
+@02579C	{b}{B0} ne peut{n}{n}pas attaquer!!
+@0257AF	{b}{J} utilise{n}{n}{A1}!!
+@0257BE	{b}{J} récupère{n}{n}{91} HP!!
+@0257D2	{b}{B0} récupère{n}{n}{91} HP!!
+@0257E4	{b}Les HP de {J}{n}{n}sont au maximum!!
+@025803	{b}Les HP de {B0}{n}{n}sont au maximum!!
+@025821	{b}{J} retrouve{n}un état{n}normal!!
+@025843	{b}{B0}{n}retrouve un{n}état normal!!
+@025864	{b}{J} recharge{n}{n}son énergie!!
+@025882	{b}{B0}{n}recharge son{n}énergie!!
+@02589C	{b}{J} récupère{n}{n}{91} EP!!
+@0258B0	{b}{B0} récupère{n}{n}{91} EP!!
+@0258C2	{b}Les EP de {J}{n}{n}sont au maximum!!
+@0258E1	{b}Les EP de {B0}{n}{n}sont au maximum!!
+@0258FF	{b}AP en hausse!!
+@02590D	{b}SP en hausse!!
+@02591B	{b}RP en hausse!!
+@025929	{b}MP en hausse!!
+@025937	{b}SP en hausse!!
+@025945	{b}{B0}:{n}AP en baisse!!
+@025955	{b}{B0}:{n}SP en baisse!!
+@025965	{b}{B0}:{n}RP en baisse!!
+@025975	{b}{B0}:{n}MP en baisse!!
+@025985	{b}{n}{J} prend{n}la fuite!!
+@025992	{b}{n}{B0}{n}prend la fuite!!
+@02599D	{b}{J} réussit{n}{n}à s'enfuir…{w}
+@0259BC	{b}{n}{B0}{n}a pris la fuite…{w}
+@0259C9	{b}Mais {B0}{n}{n}bloque la route!!
+@0259DE	{b}Mais tu lui{n}{n}coupes la route!!
+@0259FF	{b}{n}{J}{n}abandonne…{w}
+@025A11	{b}{n}{B0}{n}est vaincu!!{w}{b}
+@025A1F	{b}{J} ne peut{n}{n}plus combattre…{w}
+@025A3C	{b}{n}{J} a perdu{n}le combat…{w}
+@025A7C	{b}{J} monte{n}de niveau!!{n}Pilotage amélioré!{w}
+@025AA5	{b}{n}Pas assez d'EP!!
+@025AB7	{b}{n}Pas assez d'EP!!
+@025AC9	{b}Énergie à bloc!!{n}Les EP ne seront{n}plus consommés!!
+@025AF2	{b}{n}Mais sans effet!!
+@025B00	{b}{n}Mais sans effet!!
+@025B0E	{b}{n}Mais sans effet!!
+@025B1C	{b}Voile de vent!!{n}Les dégâts sont{n}divisés par deux!
+@025B42	{b}Goutte de vie!!{n}Retour à la vie{n}si HP à zéro!!
+@025B6C	{b}Le temps s'arrête!{n}{n}{B0} est figé!
+@025B9D	{b}EP au maximum!!
+@025BE2	Centre-ville.{n}Où veux-tu aller?
+@025BF4	Sortie impossible:{n}Unitron au garage!
+@025C13	Ville{00}
+# menus de l'atelier (largeur : pas plus que le plus long libellé anglais du même menu — à vérifier à l'écran)
+@017BCF	Régl.
+@017BD5	Dével.
+@017BDC	Obj.
+@017BE1	Stats
+@017BE7	Troc{00}
+@017BED	Aide
+@017BF2	Sauv.
+@017C6F	Perso
+@017C75	Méca
+@017C7A	Fin{00}
+@017CC5	Obj.
+@017CCA	Pièce
+@017CD0	Fin{00}
+@017D1B	Cœur
+@017D20	Jambe
+@017D24	Dos{00}{00}
+@017D2E	Fin{00}
+@017D8B	Objet
+@017D90	Outil
+@017D95	Mat.{00}
+@017DA1	Fin{00}
+@017DFE	Sauv
+@017E03	Lire
+@049BF4	 RangS
+@026440	À SUIVRE....?{n}{n}

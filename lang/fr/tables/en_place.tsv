@@ -1,0 +1,22 @@
+# Chaînes SANS pointeur fiable, réécrites EN PLACE (tools/tables.py) : longueur <= original (jusqu'au FF).
+@059C32	{b}Prêt à échanger?{n}
+@059C45	{b}Tu veux{n}annuler?{n}
+@059C5E	{b}C'est parti!{n}
+@059C77	{b}Échange réussi!{n}
+@059C89	{b}Oh oh… erreur de{n}connexion!{n}Réessaie!{n}
+@05A3A8	{b}{P} gagne de{n}l'expérience!{n}
+@05A72E	{b}Merci! Reviens{n}vite!{n}
+@05A748	{b}Merci! À{n}bientôt!{n}
+@04A22D	{b}Aucune donnée.{n}{w}
+@018FAC	Niv
+# sigles d'emplacement de l'atelier (BD RA LA UC LG BP) et des stats (RA LA) ; aide 05E6DF alignée (BG/BD)
+@0186FB	CO
+@0186FE	BD
+@018701	BG
+@018704	Cœ
+@018707	JA
+@01870A	DO
+@018A7E	BD ———
+@018A85	BG ———
+# combat : description d'arme + coût (0x25474, même longueur)
+@025474	{A1}                 {n}Coût EP: {93}

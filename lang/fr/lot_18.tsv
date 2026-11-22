@@ -1,0 +1,115 @@
+# Lot 18 — atelier : textes d'aide de menu (variantes garçon / fille), structure anglaise gardée (fin « {n} » sans attente) (22/11)
+@059794	{b}Salut, {J}.{n}Je suis en pleine{n}forme. On y va!{n}{w}{b}
+@0597C9	{b}Coucou, {J}!{n}Je suis en pleine{n}forme★ Et toi?{n}{w}{b}
+@0597F5	{b}Tu as l'air{n}entier, {J}.{n}Ne force pas trop…{n}{w}{b}
+@05982E	{b}Ah, {J}!!{n}Ouf, tu vas bien.{n}J'ai eu si peur!{n}{w}{b}
+@059861/061FDA	{b}Bon, on fait quoi?{n}
+@059861/061FF0	{b}Dis, on fait quoi?{n}
+@05987B/062006	{b}Pour voir nos{n}stats et celles{n}de l'Unitron.{n}
+@05987B/062044	{b}Ici, on voit nos{n}stats et celles de{n}l'Unitron!{n}
+@0598AE/062082	{b}Pour voir les{n}objets et pièces{n}qu'on a.{n}
+@0598AE/0620BE	{b}Ici, tu vérifies{n}nos objets et{n}nos pièces!{n}
+@0598E0/0620FC	{b}Pour sauvegarder{n}ou charger.{n}
+@0598E0/062124	{b}Ici, on sauvegarde{n}ou on charge!{n}
+@05990A/06214C	{b}Avec un câble,{n}on peut échanger{n}des pièces.{n}
+@05990A/062190	{b}Branche un câble,{n}et on peut troquer{n}des pièces!{n}
+@059938/0621D2	{b}Ici, on change{n}l'équipement de{n}l'Unitron.{n}
+@059938/062212	{b}Ici, tu changes{n}l'équipement de{n}l'Unitron!{n}
+@059964/062252	{b}Ici, on fabrique{n}des bras pour{n}l'Unitron.{n}
+@059964/06228E	{b}Ici, on crée de{n}nouveaux bras pour{n}l'Unitron!{n}
+@059982/0622CA	{b}Comme son nom{n}l'indique: retour{n}en ville.{n}
+@059982/0622F4	{b}Avec ça, on{n}retourne en ville!{n}
+@0599A5/062320	{b}Les stats, OK.{n}Lesquelles je{n}t'affiche?{n}
+@0599A5/062364	{b}D'accord, les{n}stats! Lesquelles{n}veux-tu voir?{n}
+@0599C2/06239C	{b}Voilà tes stats,{n}{J}.{n}
+@0599C2/0623BA	{b}Voilà tes stats,{n}{J}!{n}
+@0599D9/0623D8	{b}Voilà les miennes.{n}Rien de neuf.{n}
+@0599D9/06241A	{b}Héhé, mes stats.{n}Pas besoin de les{n}regarder, non?{n}
+@0599EE/062464	{b}Compris. Voilà{n}les stats de{n}l'Unitron.{n}
+@0599EE/062496	{b}D'accord! Voilà{n}les stats de{n}l'Unitron.{n}
+@059A0F/0624CC	{b}Bon, je ferme les{n}données.{n}
+@059A0F/0624F0	{b}Hop, je ferme les{n}données.{n}
+@059A0F/062676	{b}OK. Je ferme la{n}liste.{n}
+@059A0F/0626A2	{b}D'accord! Je{n}range la liste.{n}
+@059A0F/0627C4	{b}On arrête la{n}gestion? Bon, on{n}revient.{n}
+@059A0F/0627FA	{b}On arrête? Alors{n}on revient!{n}
+@059A0F/064276	{b}Bon. Je ferme{n}l'aide.{n}
+@059A0F/06429E	{b}D'accord, je{n}ferme l'aide.{n}
+@059A1B/062510	{b}Les objets, hein?{n}OK, voilà la{n}liste.{n}
+@059A1B/062554	{b}Les objets! Bon,{n}voilà la liste.{n}
+@059A38/062592	{b}Quelle pièce tu{n}veux voir?{n}
+@059A38/0625AE	{b}Quelle pièce{n}veux-tu voir?{n}
+@059A5C/0625C8	{b}Voilà la liste.{n}
+@059A5C/0625E4	{b}Et voilà la liste!{n}
+@059A74/062602	{b}Quel objet tu{n}veux voir?{n}
+@059A74/062620	{b}Quel objet{n}veux-tu voir?{n}
+@059A97/0626D2	{b}Gestion des{n}données? Attends{n}une seconde.{n}
+@059A97/06270C	{b}Les données? Oui,{n}attends un peu!{n}
+@059AC2/062740	{b}C'est bon. Alors:{n}sauvegarder ou{n}charger?{n}
+@059AC2/062786	{b}Gestion des{n}données! Sauver ou{n}charger?{n}
+@059AE1/062830	{b}Un transfert{n}d'objet? Je{n}prépare, attends.{n}
+@059AE1/062878	{b}Un transfert? Je{n}lance la machine!{n}
+@059B0F/0628BC	{b}Vérification en{n}cours…{n}
+@059B0F/0628E2	{b}Je vérifie…{n}
+@059B1D/062900	{b}Bon. Aucun{n}problème.{n}
+@059B1D/062924	{b}OK! Liaison{n}parfaite! On peut{n}y aller!{n}
+@059B3E/06296C	{b}Tiens…? Le câble{n}est pas branché,{n}on dirait?{n}{w}{b}Vérifie le câble{n}et recommence.{n}
+@059B3E/0629F0	{b}Ben? Le câble{n}est pas branché,{n}non?{n}{w}{b}Vérifie le câble{n}et réessaie!{n}
+@059B8C/062A74	{b}Alors, on lance{n}l'échange?{n}
+@059B8C/062A98	{b}Bon, on commence{n}l'échange?{n}
+@059B9E/062ABC	{b}Quel objet tu{n}transfères?{n}
+@059B9E/062AE2	{b}Quel objet tu{n}envoies?{n}
+@059BC0/062B06	{b}Quelle pièce tu{n}prends?{n}
+@059BC0/062B22	{b}Quelle pièce{n}tu prends?{n}
+@059BDC/062B3C	{b}Lequel tu prends?{n}
+@059BDC/062B54	{b}Tu prends lequel?{n}
+@059BDC/062BBC	{b}Lequel tu veux?{n}
+@059BF3/062B6A	{b}Quel objet tu{n}choisis?{n}
+@059BF3/062B88	{b}Tu choisis quel{n}objet?{n}
+@059C0F/062BD0	{b}C'est bon?{n}
+@059C0F/062BE8	{b}Ça te va?{n}
+@059C0F/06311A	{b}Cette pièce, ça{n}te va?{n}
+@059C0F/063138	{b}Cette pièce-là?{n}
+@059C0F/06320E	{b}Ce matériau, ça{n}te va?{n}
+@059C0F/063230	{b}Ce matériau-là?{n}
+@059C0F/063310	{b}Cet outil, ça{n}te va?{n}
+@059C0F/06332E	{b}Cet outil-là?{n}
+@059C1F/062BFE	{b}Attends un peu…{n}
+@059C1F/062C1E	{b}Une seconde…{n}
+@059CB9/062DE2	{b}Alors? Un autre{n}échange?{n}
+@059CB9/062E0E	{b}Alors? On fait un{n}autre échange?{n}
+@059CDC/062E38	{b}On arrête déjà?{n}OK. Je coupe le{n}courant.{n}
+@059CDC/062E74	{b}Hein? Déjà fini?{n}Bon. Je coupe le{n}courant.{n}
+@059D08/062EB6	{b}Les réglages de{n}l'Unitron? Je{n}m'en charge.{n}{w}{b}Allez, au hangar!{n}
+@059D08/062F1C	{b}Tu veux régler{n}l'Unitron? OK!{n}{w}{b}Allez, au hangar!{n}
+@059D43/062F6C	{b}Tu comptes faire{n}quoi?{n}
+@059D43/062F8A	{b}Euh, on fait{n}quoi?{n}
+@059D5D/062FA6	{b}Quelle pièce?{n}
+@059D5D/062FBE	{b}Quelle pièce tu{n}veux?{n}
+@059D6E/062FD8	{b}Compris. On{n}revient.{n}
+@059D6E/063002	{b}C'est bon, on{n}sort du hangar!{n}
+@059D88/063032	{b}Du développement?{n}À moi de montrer{n}mon talent!{n}
+@059D88/063072	{b}Du développement?{n}Allez, je vais{n}assurer★{n}
+@059DAA/0630AC	{b}Tu améliores{n}quoi? Choisis ce{n}que tu veux.{n}
+@059DAA/0630E8	{b}J'améliore quoi?{n}C'est toi qui{n}choisis, {J}.{n}
+@059DC9/063154	{b}Quel matériau? Il{n}y a des affinités,{n}fais attention!{n}
+@059DC9/0631B2	{b}Quel matériau?{n}Attention aux{n}affinités!{n}
+@059DE4/063250	{b}Un outil augmente{n}les chances de{n}réussite.{n}{w}{b}On en prend un?{n}
+@059DE4/063290	{b}Un outil, et ça{n}réussit plus{n}souvent…{n}{w}{b}Tu en veux un?{n}
+@059E2C/0632D6	{b}Quel outil?{n}
+@059E2C/0632F4	{b}Tu prends quel{n}outil?{n}
+@059E3D/06334A	{b}Bon, c'est prêt.{n}{w}{b}On lance{n}l'amélioration?{n}
+@059E3D/06338E	{b}Tout est prêt!{n}{w}{b}J'améliore,{n}alors?{n}
+@059E70/0633CA	{b}C'est parti pour{n}l'amélioration.{n}
+@059E70/0633EC	{b}Allez, hop!{n}J'améliore!{n}
+@059E7E/063416	{b}Ouais! Nouveau{n}bras terminé!{n}
+@059E7E/06344C	{b}Youpi! Un nouveau{n}bras★{n}
+@059E96/06347E	{b}Hmmm… Dommage,{n}pas de nouveau{n}bras.{n}
+@059E96/0634CA	{b}…Hein? Zut.{n}{J}, pas de{n}nouveau bras…{n}
+@059EC8/063524	{b}…{n}Désolé… c'est{n}raté.{n}
+@059EC8/063550	{b}Ah…! …Euh,{n}pardon. C'est{n}raté.{n}
+@059EE1/063590	{b}On continue le{n}développement?{n}
+@059EE1/0635AE	{b}On continue?{n}
+@059EFC/0635CA	{b}C'est fini?{n}{w}{b}Si tu trouves un{n}bon matériau,{n}rapporte-le!{n}
+@059EFC/063620	{b}Quoi, déjà fini?{n}{w}{b}Si tu trouves un{n}bon matériau, on{n}recommence!{n}
+@059F3A/06367A	{b}À plus tard.{n}{J}, fais{n}attention à toi.{n}

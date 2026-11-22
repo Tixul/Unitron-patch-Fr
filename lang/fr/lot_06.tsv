@@ -1,0 +1,47 @@
+# Lot 06 — rang X, fin de l'Arène, le vieux maître et ses techniques, Ceus la voyante (22/11)
+# わざ = « Art du … », おうぎ = « Secret … » (descriptions de techniques, 3 lignes, sans {w})
+@04DC2E/05061A	{b}{J}!!{n}Alors, ce rang X?{n}Ça fait longtemps!{w}{b}Tu n'as rien perdu{n}de ta forme. On{n}voit le champion!{w}{b}On pourra encore{n}participer, alors{n}revenons souvent!{w}
+@04DCEE	{b}Tiens, {J}.{n}Toujours en forme,{n}on dirait.{w}{b}Oups, désolé,{n}l'Arène prépare{n}un tournoi.{w}{b}Va tuer le temps{n}sur la place ou{n}à la taverne.{w}
+@04DD6B	{b}…Quoi?{n}L'Arène est pas{n}encore prête.{w}{b}Va donc te{n}détendre sur la{n}place.{w}
+@04DDBA	{b}…Tiens?{n}Tu n'as pas assez{n}pour t'inscrire.{w}
+@04DDE4	{b}…C'est la fin.{n}La flamme de ta{n}vie, je la prends.{w}{b}Toutes les flammes{n}de vie, je les{n}moissonne…{w}{b}…pour les offrir{n}au grand maître.{w}{b}Accepte tout. Vis{n}à jamais, parcelle{n}de la force qui{w}{b}circule.{w}
+@04DE79	{b}…{J}!!{n}…{J}!!!{w}{b}Qu'est-ce que tu{n}as!?{w}{b}Il faut fuir!{n}{J}!!!!{w}
+@04DEBB	{b}{J}! Ça va!?{n}{J}!!{n}Fuis, vite!!{w}{b}Nooooon!!{w}
+@04DF0F	{b}…En route vers{n}un monde nouveau.{n}Une voie nouvelle.{w}{b}……………………{n}……………………{n}……………………{w}
+@04E075	Hm, {J}. Tu{n}continues ton{n}entraînement?{w}{b}Nul ne peut{n}maîtriser cette{n}voie à la{w}{b}perfection. Ne{n}relâche pas tes{n}efforts.{w}{b}
+@04E0EB	Héhé… je n'ai{n}plus rien à{n}t'apprendre, mais{w}{b}toi, ça ira.{w}{b}
+@04E113	{J}…{n}Rien que ta visite{n}me fait plaisir.{w}{b}Si tu as le temps,{n}reviens me voir,{n}veux-tu?{w}{b}
+@04E165	Héhé…{n}Je me fais vieux…{w}{b}Je suis devenu{n}bien sensible.{n}…Ce n'est pas si{w}{b}mal, peut-être…{w}{b}
+@04E1BA	Hm… {J}.{n}Alors, cet{n}entraînement?{w}{b}Si tu t'en sens{n}capable, je te{n}transmettrai mes{w}{b}bottes secrètes.{w}{b}
+@04E22C	…Alors regarde-{n}moi dans les yeux.{n}Dans mon regard,{w}{b}tu verras toute la{n}force…{w}{b}
+@04E280	…Hmm.{n}Ton entraînement{n}ne suffit pas.{w}{b}Reviens plus tard.{w}{b}
+@04E2C3	Hm. Tu t'es bien{n}démené, on dirait.{n}C'est une bonne{w}{b}chose. Je vais{n}t'enseigner une de{n}mes bottes.{w}{b}Choisis-la.{w}{b}
+@04E35A	Art du feu: la{n}flamme originelle{n}consume l'ennemi.
+@04E37F	Fait monter{n}l'énergie du cœur:{n}hausse AP et RP.
+@04E3AD	Secret du feu: un{n}éclair né de la{n}fin du monde.
+@04E3D1	Secret: emballe le{n}cœur et hausse{n}toutes les stats.
+@04E3FF	Art du bois: une{n}lance d'acier{n}transperce.
+@04E420	Un tourbillon de{n}feuilles protège:{n}hausse SP et RP.
+@04E44B	Secret: l'arbre{n}Yggdrasil restaure{n}tout sauf les EP.
+@04E47B	Secret: Agastya,{n}maître du temps,{n}fige l'ennemi.
+@04E4A7	Art de l'eau: un{n}jet à haute{n}pression perfore.
+@04E4D6	Un dédale de brume{n}affaiblit les{n}stats ennemies.
+@04E506	Secret de l'eau:{n}un tourbillon noir{n}avale l'ennemi.
+@04E530	Secret: la goutte{n}de vie permet de{n}renaître une fois.
+@04E55C	Art du vent: des{n}lames d'air{n}lacèrent l'ennemi.
+@04E585	S'entoure de vent:{n}hausse RP et MP.
+@04E5B0	Secret du vent:{n}la foudre tombe{n}du ciel.
+@04E5DA	Secret: l'esprit{n}du vent te protège{n}des dégâts.
+@04E60B	Art de la terre:{n}des griffes{n}d'obsidienne.
+@04E639	Dresse un mur de{n}roche: hausse{n}AP et SP.
+@04E665	Secret de terre:{n}des crocs de jais{n}broient l'ennemi.
+@04E694	Secret: l'esprit{n}de la terre réduit{n}le coût d'EP à 0.
+@04E6BF	Celle-ci, alors?  {n}
+@04E6D8	Compris. Alors,{n}que fais-tu?{w}{b}
+@04E6FD	Bien. Ma botte{n}secrète est{n}désormais tienne!{w}{b}
+@04E72C	…{n}…{J}, retiens{n}bien ceci.{w}{b}Celui qui détient{n}la force doit être{n}prudent. N'en fais{w}{b}jamais mauvais{n}usage.{w}{b}
+@04E7A6	Je reste ici.{n}Reviens quand tu{n}veux.{w}{b}
+@04E7D0	Ne compte pas sur{n}les techniques:{n}crois en toi.{w}{b}Mais tu le sais{n}déjà, je pense.{w}{b}
+@04E827	…Hmmmm.{n}Mes prédictions…{n}ne marchent pas…{w}{b}Pourquoi donc?{n}Hmmm.{w}{b}…{n}…{n}…{w}{b}…Oh?{n}Qui es-tu?{w}{b}…Ah, {J}.{n}…Oh, pardon!{w}{b}Je m'appelle Ceus.{n}Ceus Gildeen.{n}Je suis voyante.{w}{b}Mes prédictions{n}ont plutôt bonne{n}réputation.{w}{b}Tiens, je t'offre{n}une séance!{w}{b}…{n}…{n}…{w}{b}…Je vois. Écoute,{n}{J}: demain,{n}tu vas te noyer.{w}{b}Ton avenir sent{n}l'eau. Fais{n}attention.{w}{b}
+@04E9C1	Hein? Attention!{n}Ne t'approche pas{n}de l'eau!{w}{b}
+@04E9EB	Hm, {J}.{n}Te voilà.{w}{b}J'ai quelque chose{n}à te transmettre.{n}Tout ce que j'ai…{w}{b}Autrefois, j'étais{n}champion. Héhé,{n}il y a bien{w}{b}longtemps.{w}{b}À l'époque, j'ai{n}créé plusieurs{n}techniques…{w}{b}…des techniques{n}de combat. Je veux{n}te les léguer.{w}{b}Il me reste peu de{n}temps à vivre. Je{n}veux les laisser{w}{b}à quelqu'un. Tu{n}trouveras ça{n}pesant, mais…{w}{b}accepterais-tu?{n}Je ne te force{n}pas. Alors?{w}{b}…{n}Merci. Je te suis{n}reconnaissant.{w}{b}Mais ces bottes{n}exigent une{n}certaine force.{w}{b}Quand tu l'auras{n}acquise, je te{n}les enseignerai.{w}{b}À bientôt,{n}{J}. Et pense{n}à t'entraîner.{w}{b}

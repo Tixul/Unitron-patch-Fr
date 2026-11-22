@@ -1,0 +1,64 @@
+# Lot 02 — création du personnage, menus divers, dieux-gardiens (22/11)
+# Exclus ici (texte défilant, à traiter à part) : @026457 @0266A4 @0268E6 ; données : @026B99 @049936
+@026B22	GAME  OVER
+@026C12	{74} {7C} {b} Annuler?{n}   Oui Non
+@026C2A	{b}Pilote
+@026C32	{b}Binôme
+@026C3B	{b}Choisis le pilote{n}{n}      {77}{78}:Choix
+@026C5B	{b}C'est bon?{n}{n}    Oui   Non
+@026C82	{b} Humain
+@026C8D	{b} Sylvain
+@026C98	{b}  Ondin
+@026CA3	{b}  Avien
+@026CAE	{b} Saurien
+@026CEA	{b}Rena
+@026CF0	{b}Chris
+@026CF7	{b}Leaf
+@026CFD	{b}Zappa
+@026D04	{b}Shera
+@026D0B	{b}Fezar
+@0497DF	50 HP rendus{00}
+@0497ED	100 HP rendus{00}
+@0497FC	150 HP rendus{00}
+@04980B	Tous HP rendus{00}
+@04981B	États soignés{00}
+@0498D9	Zone1
+@0498DF	Zone2
+@0498E5	Zone3
+@0498EB	Zone4
+@0498F1	Zone5
+@0498F7	Zone6
+@0498FD	Zone7
+@049BD1	 RangE
+@049BD8	 RangD
+@049BDF	 RangC
+@049BE6	 RangB
+@049BED	 RangA
+@049ECE	Retour{n}
+@049ED6	{b}{n}Où veux-tu aller?{n}
+@049F06	{b}{n}À qui parler?{n}
+@049F18	Jean
+@049F1C	Lily
+@049F21	Sirius
+@049F28	Galb
+@049F2D	Lana
+@049F32	Wyse
+@049F37	Ziggy
+@049F3D	Ceus
+@049F42	Helmut
+@049F49	Alda
+@049F4E	Kalmia
+@049F54	Meese
+@049F5A	Colla
+@049F60	Tetis
+@049FA3	    Oui   Non
+@049FB0	Partir{n}
+@04A34C	{b}Je suis Ent,{n}gardien de la{n}forêt nourricière.{w}{b}Tu as traversé la{n}Forêt Verdoyante{n}jusqu'à moi.{w}{b}Jeune pilote,{n}veux-tu passer{n}l'épreuve du pacte{w}{b}pour obtenir la{n}bénédiction de la{n}forêt?{w}{b}Réponds. Si tu{n}refuses, je te{n}renverrai dehors.{w}{b}Acceptes-tu donc{n}l'épreuve du{n}pacte?{w}
+@04A466	{b}Ta réponse est{n}entendue. Voici{n}venue l'épreuve!{w}
+@04A499	{b}…Préserver ta vie{n}fait aussi partie{n}de ta mission.{w}{b}Ta réponse n'a{n}rien de honteux.{w}{b}Je vais donc te{n}renvoyer dans le{n}monde extérieur.{w}
+@04A520	{b}Tu m'as vaincu.{n}Ta force mérite{n}ma bénédiction.{w}{b}Reçois donc{n}l'Emblème de{n}Verdure.{w}{b}{n}Emblème de Verdure{n}obtenu!{w}
+@04A594	{b}Mon nom est{n}Kraken. Je règne{n}sur l'océan bleu{w}{b}et les rivages{n}blancs.{w}{b}Tu as traversé le{n}Couloir Azur{n}jusqu'à moi.{w}{b}Jeune pilote,{n}veux-tu passer{n}l'épreuve du pacte{w}{b}pour obtenir la{n}bénédiction de{n}l'eau?{w}{b}Réponds. Si tu{n}refuses, je te{n}renverrai dehors.{w}{b}Acceptes-tu donc{n}l'épreuve du{n}pacte?{w}
+@04A6AB	{b}Tu m'as vaincu.{n}Ta force mérite{n}ma bénédiction.{w}{b}Reçois donc{n}l'Emblème d'Azur.{w}{b}{n}Emblème d'Azur{n}obtenu!{w}
+@04A71D	{b}Mon nom est Roc.{n}Drapé de nuages,{n}je danse dans{w}{b}les cieux infinis.{w}{b}Tu as bravé{n}mille dangers{n}jusqu'à moi.{w}{b}Jeune pilote,{n}veux-tu passer{n}l'épreuve du pacte{w}{b}pour obtenir la{n}bénédiction du{n}vent?{w}{b}Réponds. Si tu{n}refuses, je te{n}renverrai dehors.{w}{b}Acceptes-tu donc{n}l'épreuve du{n}pacte?{w}
+@04A827	{b}Tu m'as vaincu.{n}Ta force mérite{n}ma bénédiction.{w}{b}Reçois donc{n}l'Emblème Céleste.{w}{b}{n}Emblème Céleste{n}obtenu!{w}
+@04A898	{b}Mon nom est{n}Béhémoth. Je garde{n}la terre, pilier{w}{b}de toute chose, et{n}sa source rouge.{w}{b}Tu as traversé{n}les ténèbres sans{n}fin jusqu'à moi.{w}{b}Jeune pilote,{n}veux-tu passer{n}l'épreuve du pacte{w}{b}pour obtenir la{n}bénédiction de la{n}terre?{w}{b}Réponds. Si tu{n}refuses, je te{n}renverrai dehors.{w}{b}Acceptes-tu donc{n}l'épreuve du{n}pacte?{w}
